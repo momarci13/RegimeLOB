@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "n_samples": 11960,
+  "n_train": 7156,
+  "n_validation": 2372,
+  "n_test": 2392,
+  "features": [
+    "spread_bps",
+    "microprice_delta_bps",
+    "top_imbalance",
+    "imbalance_l1",
+    "log_depth_l1",
+    "imbalance_l2",
+    "log_depth_l2",
+    "imbalance_l3",
+    "log_depth_l3",
+    "imbalance_l4",
+    "log_depth_l4",
+    "imbalance_l5",
+    "log_depth_l5",
+    "weighted_imbalance",
+    "return_1",
+    "return_5",
+    "realized_vol_20",
+    "trade_intensity_20"
+  ],
+  "data_source": "synthetic_smoke_test",
+  "warning": "Synthetic results are engineering validation, not evidence of market alpha."
+}

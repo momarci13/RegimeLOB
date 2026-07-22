@@ -1,0 +1,26 @@
+seed: 42
+data:
+  n_events: 12000
+  levels: 5
+  horizon: 20
+  threshold_bps: 0.35
+  sequence_length: 32
+split:
+  train_fraction: 0.60
+  validation_fraction: 0.20
+  embargo: 20
+models:
+  logistic:
+    C: 1.0
+  random_forest:
+    n_estimators: 120
+    max_depth: 8
+  tcn:
+    channels: 24
+    epochs: 8
+    batch_size: 256
+    learning_rate: 0.001
+evaluation:
+  transaction_cost_bps: 0.4
+  confidence_threshold: 0.45
+
